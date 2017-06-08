@@ -1,7 +1,7 @@
 # GOPATH
 
 I am using devenv to override GOPATH, creating a per project go environment.
-To do this I set the GOPATH to the vase project directory and create
+To do this I set the GOPATH to the base project directory and create
 the required directories through command calls:
 
 ```
