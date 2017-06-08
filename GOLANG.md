@@ -7,7 +7,7 @@ the required directories through command calls:
 ```
 name: tool
 repositories:
-- name: hasher
+- name: tool
   path: src/github.com/example/tool
   url: git@github.com/example/tool
 env:
