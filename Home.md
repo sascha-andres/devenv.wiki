@@ -1,6 +1,6 @@
 Working on devenv
 
-[Add a command]
+[Add a command](https://github.com/sascha-andres/devenv/wiki/Add-a-new-command)
 
 Tips and tricks:
 
