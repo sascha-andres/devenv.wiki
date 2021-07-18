@@ -8,3 +8,4 @@ This article outlines the steps required to add a new command
 3. You may add more files (and functions as required)
 4. Add the command to internal/interactive:commands or internal/interactive:repositoryCommands depending on whether the command works on a single repository or the environment
 5. Add it to completer in devenv/cmd/interpreter.go
+6. Document it in README
